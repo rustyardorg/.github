@@ -32,6 +32,18 @@ Type the name of an app you already use. Rustyard shows you the alternatives wri
 - Being written in Rust doesn't make an app good or safe by itself, so every app has its own page with what we know about it.
 - Rustyard is still new. If something doesn't work, [tell us](https://github.com/rustyardorg/rustyard/issues).
 
+## Where Rustyard is published
+
+| Channel | Where it lives |
+|---|---|
+| Downloads, `.deb` and `.rpm` | [Releases](https://github.com/rustyardorg/rustyard/releases) in this organization |
+| Homebrew | [rustyardorg/homebrew-tap](https://github.com/rustyardorg/homebrew-tap) |
+| Scoop | [rustyardorg/scoop-bucket](https://github.com/rustyardorg/scoop-bucket) |
+| WinGet | Submitted from [mskre/winget-pkgs](https://github.com/mskre/winget-pkgs), the personal fork of Mikkel Skretteberg, one of the three of us. WinGet's tooling sends pull requests from the fork of the account that submits them. The first one is still [in review](https://github.com/microsoft/winget-pkgs/pull/509885). |
+| Nix | The flake in [rustyardorg/rustyard](https://github.com/rustyardorg/rustyard) |
+
+Homebrew, Scoop and WinGet install the same files as the release page, checked against the same checksums. Nix builds from the source. [How each channel gets a new version](https://github.com/rustyardorg/rustyard/blob/main/packaging/README.md).
+
 ## Made an app in Rust?
 
 Adding it takes one small text file. [Here's how](https://github.com/rustyardorg/rustyard/blob/main/CONTRIBUTING.md). Not made one yourself, but missing one? [Suggest it](https://github.com/rustyardorg/rustyard/issues).
